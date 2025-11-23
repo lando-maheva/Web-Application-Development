@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body class="body">
+    
+
+    <script>
+        let array =[
+        
+        ];
+        let n=3 
+        for(let i = 1; i<n;i++ ){
+            let output = prompt("enter elements of the array");
+            array.push(output)
+        }
+        for(let i=0; i<n;i++){
+            let paragraph = document.createElement('p')
+                paragraph.textContent = array[i]
+                document.body.appendChild(paragraph)
+        }
+        //console.log(array)
+       
+    </script>
+</body>
+</html>

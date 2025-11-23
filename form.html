@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            
+            min-height: 100vh;
+            
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 450px; 
+            background-color: #ffffff;
+            padding: 32px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-title {
+            font-size: 1.5rem; 
+            font-weight: 700;
+            text-align: center;
+            color: #1e293b; 
+            margin-bottom: 24px;
+        }
+        
+        .form-group {
+            margin-bottom: 16px; 
+        }
+        .form-label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #475569; 
+            margin-bottom: 6px;
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            font-size: 1rem;
+        }
+
+        .form-textarea {
+            resize: vertical;
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+            outline: none;
+        }
+
+        
+        .button-group {
+            display: flex;
+            justify-content: center; 
+            padding-top: 20px;
+        }
+
+        .btn-submit {
+            padding: 10px 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: background-color 0.15s ease-in-out;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            
+            background-color: #16dad0;
+            color: black;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-submit:hover {
+            background-color: #16dad0; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">   
+           <div class="logo">
+                <h1 class="logo">Portfo<span>lio.</span></h1>
+           </div>
+            <ul>
+                <li>
+                    <a href="portfolio.css">Home</a>
+                </li>
+                 <li>
+                    <a href="timetable.html">Projects</a>
+                </li>
+                 <li>
+                    <a href="#">About</a>
+                </li>
+                 <li>
+                    <a href="form.html">Contact</a>
+                </li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <div class="form-container">
+        <h1 class="form-title">Contact Us</h1>
+        
+        <form action="#" method="POST">
+
+            
+            <div class="form-group">
+                <label for="full_name" class="form-label">Full Name</label>
+                <input type="text" id="full_name" name="full_name" placeholder="Your Name" required class="form-input">
+                
+            </div>
+            <div class="form-group">
+                <label for="gender" class="form-label">Gender</label>
+                <input type="text" id="full_name" name="full_name" placeholder="Your Name" required class="form-input">
+                
+            </div>
+            
+
+            
+            <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required 
+                       class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label for="comments" class="form-label">Message</label>
+                <textarea id="comments" name="comments" rows="4" placeholder="Your Message"
+                          class="form-textarea"></textarea>
+            </div>
+
+            
+            <div class="button-group">
+                <button type="submit" class="btn btn-submit">
+                    Send Message
+                </button>
+            </div>
+            
+        </form>
+    </div>
+
+</body>
+</html>

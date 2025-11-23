@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Color Change</title>
+</head>
+<style>
+    
+</style>
+<body id="body-page">
+    <button id="button">Change Color</button>
+
+    <h1>Dynaic List</h1>
+    <input type="text" name="list" id="list">
+    <button id="add">Add Item</button>
+    <div id="output">
+
+
+        <br><br>
+    <button id="greet">Greet Me</button>
+    </div>
+<br><br>
+<textarea name="texet" id="text"></textarea>
+    <script>
+        const button = document.getElementById('add')
+        let input = document.getElementById('list')
+        let output = document.getElementById('output')
+
+        button.addEventListener('click', function(){
+            let paragraph = document.createElement('p')
+            paragraph.textContent = input.value
+            output.appendChild(paragraph)
+        })
+
+
+    //     const body = document.getElementById('body-page');
+    //     const  button = document.getElementById('button')
+    //     function cliicked(){
+        
+    //         body.style.backgroundColor = 'blue'
+    //    }
+    //    button.addEventListener('click', cliicked)
+
+
+        let buttonGreet = document.getElementById('greet')
+        buttonGreet.addEventListener('click', function(){
+            let inputField = document.createElement('input')
+            // This asks the user for input and stores it in the 'userName' variable
+            const userName = prompt("Please enter your name:");
+
+            // You can then display the result in an alert
+            if (userName) {
+            alert('Hello ' + userName + ", welcome to my website");
+            }
+              output.appendChild(inputField)
+            alert('hello ' + inputField.value + ", welcome to my website");  
+            
+        })
+
+
+        let textArea = document.getElementById('text')
+
+        textArea.addEventListener('keyup', function(){
+            div = document.createElement('div')
+            div.textContent = textArea.value
+            output.appendChild(div)
+
+        })
+        
+    </script>
+    
+</body>
+</html>
